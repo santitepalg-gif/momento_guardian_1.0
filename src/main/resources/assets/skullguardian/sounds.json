@@ -1,0 +1,20 @@
+{
+  "animation": {
+    "subtitle": "subtitles.skullguardian.animation",
+    "sounds": [
+      {
+        "name": "skullguardian:animation",
+        "stream": true
+      }
+    ]
+  },
+  "momento": {
+    "subtitle": "subtitles.skullguardian.momento",
+    "sounds": [
+      {
+        "name": "skullguardian:momento",
+        "stream": true
+      }
+    ]
+  }
+}
